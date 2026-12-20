@@ -48,3 +48,10 @@ Phân tích mối liên hệ giữa đặc trưng âm thanh, thể loại và m�
    1. `notebooks/01_preprocessing.ipynb`: tạo dữ liệu đã xử lý trong `data/processed/`
    2. `notebooks/02_analysis.ipynb`
    3. `notebooks/03_visualization.ipynb`
+
+## Báo cáo tương tác với Power BI
+
+Nhóm sử dụng Microsoft Power BI để xây dựng báo cáo tương tác, trực quan hóa kết quả phân tích và hỗ trợ khám phá dữ liệu Spotify thông qua các bộ lọc.
+
+- [Xem báo cáo Power BI trực tuyến](https://app.powerbi.com/links/wKAdM3WJa-?ctid=fc0bdaaf-292e-45cc-b51f-872867f9c981&pbi_source=linkShare)
+- [Tải file Power BI (.pbix)](powerbi/Spotify%20Analysis%20-%20Genre%2C%20Audio%20%26%20Popularity.pbix)
